@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: conserjeria
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/conserjeria_db
+    username: root
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: 8083
+
+  eureka:
+    client:
+      service-url:
+        defaultZone: http://localhost:8761/eureka/
